@@ -1,0 +1,2 @@
+# Sekkadi-Pure-Mountain-Honey-Nature-s-Wild-Sweetness-from-the-Western-Ghats
+Sekkadi Pure Mountain Honey (https://sekkadi.com/products/pure-mountain-honey/ ) is a premium, naturally harvested Mountain Honey known for its purity, rich flavour, and wellness benefits. This authentic Honey is collected from the untouched Western Ghats, offering natural nutrition and traditional goodness in every drop.
